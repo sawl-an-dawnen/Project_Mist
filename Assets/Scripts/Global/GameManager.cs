@@ -100,5 +100,4 @@ public class GameManager
         inControl = false;
         canInvert = invertAbilityLock;
     }
-
 }

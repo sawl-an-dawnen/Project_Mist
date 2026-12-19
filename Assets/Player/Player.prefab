@@ -1847,6 +1847,10 @@ PrefabInstance:
       propertyPath: footstepAudioSource
       value: 
       objectReference: {fileID: 5497036159527300305}
+    - target: {fileID: 2502838728977384958, guid: a0ab9ab465d51cc46b2b5c40dd44ce67, type: 3}
+      propertyPath: boulderMovementMultiplier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3969860185939062347, guid: a0ab9ab465d51cc46b2b5c40dd44ce67, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

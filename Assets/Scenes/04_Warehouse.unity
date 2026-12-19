@@ -23444,7 +23444,7 @@ GameObject:
   - component: {fileID: 311928569}
   m_Layer: 9
   m_Name: box (6)
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -29378,7 +29378,7 @@ GameObject:
   - component: {fileID: 387981288}
   m_Layer: 9
   m_Name: box (5)
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -51590,7 +51590,7 @@ GameObject:
   - component: {fileID: 667132286}
   m_Layer: 3
   m_Name: Wall (6)
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -54825,7 +54825,7 @@ GameObject:
   - component: {fileID: 694937713}
   m_Layer: 9
   m_Name: box (2)
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -59724,7 +59724,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 192904002408320322, guid: 9f535a55ccc90e54a81b7155566018d7, type: 3}
       propertyPath: m_LocalScale.x
-      value: 5.074553
+      value: 5.1066136
       objectReference: {fileID: 0}
     - target: {fileID: 192904002408320322, guid: 9f535a55ccc90e54a81b7155566018d7, type: 3}
       propertyPath: m_LocalScale.y
@@ -59732,11 +59732,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 192904002408320322, guid: 9f535a55ccc90e54a81b7155566018d7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.1717
+      value: 15.008
       objectReference: {fileID: 0}
     - target: {fileID: 192904002408320322, guid: 9f535a55ccc90e54a81b7155566018d7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.9551
+      value: -1.142
       objectReference: {fileID: 0}
     - target: {fileID: 192904002408320322, guid: 9f535a55ccc90e54a81b7155566018d7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -59776,7 +59776,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1193252817411701339, guid: 9f535a55ccc90e54a81b7155566018d7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7053176428179691730, guid: 9f535a55ccc90e54a81b7155566018d7, type: 3}
       propertyPath: m_Color.a
@@ -96148,7 +96148,7 @@ GameObject:
   - component: {fileID: 1234207627}
   m_Layer: 9
   m_Name: box (3)
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -106100,7 +106100,7 @@ GameObject:
   - component: {fileID: 1351054129}
   m_Layer: 9
   m_Name: box (4)
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -111888,8 +111888,8 @@ Transform:
   m_GameObject: {fileID: 1423496021}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 16.1581, y: 0.07800001, z: 0.14725505}
-  m_LocalScale: {x: 3.193834, y: 0.864351, z: 6.7452}
+  m_LocalPosition: {x: 15.8104, y: 0.07800001, z: 0.14725505}
+  m_LocalScale: {x: 2.4985363, y: 0.864351, z: 6.7452}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 863310543}
@@ -153818,7 +153818,7 @@ GameObject:
   - component: {fileID: 2015886273}
   m_Layer: 9
   m_Name: box
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -155713,7 +155713,7 @@ GameObject:
   - component: {fileID: 2036479168}
   m_Layer: 9
   m_Name: box (1)
-  m_TagString: Untagged
+  m_TagString: Concrete
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

@@ -43,6 +43,7 @@ public static class SaveSystem
         string path = Application.persistentDataPath + "/gamedat.txt";
         if (File.Exists(path))
         {
+            Debug.Log("Save file deleted " + path);
             File.Delete(path);
         }
         else
